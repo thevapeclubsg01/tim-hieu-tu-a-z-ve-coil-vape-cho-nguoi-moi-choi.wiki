@@ -5,7 +5,7 @@ _Coil Vape là gì? Đối với những người không quen với thuốc lá 
 
 Coil  là một cuộn cảm, tương tự như một dây dẫn có dạng Coil , xoắn ốc hoặc xoắn. Được hiểu là phần đèn xông có khả năng đốt nóng cho tinh dầu bay hơi, tinh dầu sẽ bay hơi thành khói sau khi được bông hút. Người hút thuốc sẽ hút và nhả khói. Có nhiều vật liệu và cấu trúc khác nhau của dây cuộn.
 
-![Coil Vape là gì?](https://blog.anteraja.id/wp-content/uploads/2021/08/Kawat-Coil-Vape-Yang-Awet-dan-Terbaik.jpg)
+![Coil Vape là gì?](https://picresize.com/images/rsz_kawat-coil-vape-yang-awet-dan-terbaik.jpg)
 
 _Coil Vape là gì?_
 
@@ -32,7 +32,7 @@ Nhiều người thường nhầm lẫn giữa chất liệu Coil  và loại C
 *   Coil Clapton: Coil Clapton sử dụng một sợi dây tròn trơn có kích thước 26-28, và được quấn bằng một sợi dây nhỏ khác có kích thước 36-38. Coil  Clapton sẽ có ohm nhỏ hơn, nhưng hương vị mạnh mẽ hơn Coil  đơn.
     
 
-_![Những Coil thịnh hành hiện nay](https://bizweb.dktcdn.net/100/329/427/articles/avocado-24-mm-bottom-airflow-geek-vape-23.jpg?v=1581131456163)_
+_![Những Coil thịnh hành hiện nay](https://picresize.com/images/rsz_avocado-24-mm-bottom-airflow-geek-vape-23.jpg)_
 
 _Những Coil thịnh hành hiện nay_
 
